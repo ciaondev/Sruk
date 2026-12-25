@@ -10,3 +10,28 @@ LibRaw 0.21.3
   저작권 고지 / Copyright notice: licenses/LibRaw-COPYRIGHT (소스: third_party/LibRaw/COPYRIGHT)
   LibRaw 소스 코드(수정 없음) / Source code (unmodified): https://github.com/LibRaw/LibRaw (tag 0.21.3)
   LibRaw는 dcraw(Dave Coffin)의 코드를 기반으로 합니다. / LibRaw is based on dcraw by Dave Coffin.
+
+libwebp 1.6.0 (디코더·demux만 / decoder and demux only)
+  Copyright (c) 2010, Google Inc. All rights reserved.
+  https://chromium.googlesource.com/webm/libwebp
+  BSD 3-Clause 라이선스 / BSD 3-Clause License: licenses/libwebp-COPYING.txt
+  특허 허여 / Additional patent grant: licenses/libwebp-PATENTS.txt
+  소스(수정 없음) / Source (unmodified): https://github.com/webmproject/libwebp (tag v1.6.0)
+
+lunasvg 3.5.0, plutovg
+  Copyright (c) 2020-2025 Samuel Ugochukwu
+  https://github.com/sammycage/lunasvg
+  MIT 라이선스 / MIT License: licenses/lunasvg-LICENSE.txt, licenses/plutovg-LICENSE.txt
+  plutovg에는 FreeType 프로젝트의 래스터라이저 일부가 들어 있습니다(FreeType License).
+  plutovg includes parts of the FreeType rasterizer (FreeType License): licenses/plutovg-FreeType-FTL.txt
+  Portions of this software are copyright (c) The FreeType Project (www.freetype.org). All rights reserved.
+  plutovg에는 stb_image·stb_image_write·stb_truetype(public domain / MIT)이 들어 있습니다.
+  수정 / Changes: source/lunasvg.cpp(파일 읽기를 stdio로 / file loading via stdio),
+                  source/graphics.cpp(맞는 글꼴이 없을 때 맑은 고딕 먼저 / Malgun Gothic as the first fallback font)
+
+stb_image 2.34 (Sean Barrett, public domain / MIT) — TGA, PSD, HDR, PNM
+  https://github.com/nothings/stb
+
+QOI (Dominic Szablewski, MIT)
+  https://github.com/phoboslab/qoi
+  라이선스 / License: licenses/qoi-LICENSE.txt
